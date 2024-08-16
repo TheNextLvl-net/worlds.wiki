@@ -1,7 +1,7 @@
 ## Commands
 
-| Command                                                                         | Description                                                   | Permission                 |
-|---------------------------------------------------------------------------------|---------------------------------------------------------------|----------------------------|
+| Command                                                                           | Description                                                   | Permission                 |
+|-----------------------------------------------------------------------------------|---------------------------------------------------------------|----------------------------|
 | `/world clone <world> <key> [template]`                                           | clone a world                                                 | worlds.command.clone       |
 | `/world create <key> generator <generator> [<dimension>] [<structures>] [<seed>]` | create a world using a custom world generator plugin          | worlds.command.create      |
 | `/world create <key> preset <preset> [<dimension>] [<structures>] [<seed>]`       | create a world using a preset                                 | worlds.command.create      |
