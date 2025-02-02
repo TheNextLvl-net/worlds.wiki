@@ -23,3 +23,8 @@
 | `/world spawn`                                                                    | teleport yourself to the spawn of your current world          | worlds.command.spawn       |
 | `/world teleport <world> [<entities>] [<position>]`                               | teleport something to a different position in a certain world | worlds.command.teleport    |
 | `/world unload <world> [<fallback>]`                                              | unload a world                                                | worlds.command.unload      |
+
+# World links
+
+World links only restore vanilla behavior between custom overworld nether and end dimensions<br>
+You can't create custom portals or define spawn points
