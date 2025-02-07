@@ -9,7 +9,7 @@
 | `/world delete <world> [<flags>]`                                                 | immediately delete or schedule a world for deletion           | worlds.command.delete      |
 | `/world import <world> [<key>] [<dimension>] [<generator>]`                       | import a world from files                                     | worlds.command.import      |
 | `/world info [<world>]`                                                           | display info about a certain world                            | worlds.command.info        |
-| `/world link create <source> <destination>`                                       | link to worlds                                                | worlds.command.link.create |
+| `/world link create <source> <destination>`                                       | link two worlds                                                | worlds.command.link.create |
 | `/world link list`                                                                | display all links                                             | worlds.command.link.list   |
 | `/world link remove <world> <relative>`                                           | unlink two worlds                                             | worlds.command.link.remove |
 | `/world list`                                                                     | list all loaded worlds                                        | worlds.command.list        |
